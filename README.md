@@ -6,9 +6,9 @@
 </p>
 
 <p>
-  <a href="https://kariman11.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-kariman11.github.io-2563eb?style=flat-square"></a>
-  <a href="https://linkedin.com/in/kariman-nasr-70237b126"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Kariman%20Nasr-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:kariman.nasr.11@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kariman.nasr.11%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://kariman11.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://linkedin.com/in/kariman-nasr-70237b126"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5aDR2MTJIM3pNOSA5aDMuOHYxLjdoLjFjLjUtMSAxLjgtMiAzLjgtMiA0IDAgNC44IDIuNiA0LjggNlYyMWgtNHYtNS42YzAtMS4zIDAtMy0xLjktM3MtMi4xIDEuNC0yLjEgMi45VjIxSDl6Ii8%2BPC9zdmc%2B"></a>
+  <a href="mailto:kariman.nasr.11@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ## What I do
