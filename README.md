@@ -26,7 +26,7 @@ Products of Orthoplex Solutions, Delta Retail Solution, EEC Group and their clie
 |---|---|---|
 | **TapType** | Development lead, backend | Orthoplex's multi-tenant healthcare SaaS for pharmacies and clinics in Canada and the US: patient intake, subscriptions, e-signed PDFs, fax, AWS ECS, compliance. |
 | **RemedyGo** | Development lead | Virtual pharmacist consultations: live matching to an available pharmacist, in-browser audio calls (WebRTC / Telnyx) and prescriptions by fax. |
-| **[Demiana Health](https://demiana.health)** | Development lead | A client telemedicine platform with a patient-intake assessment flow and a React / TypeScript website. |
+| **Demiana Health** | Development lead | A client telemedicine platform with a patient-intake assessment flow and a React / TypeScript website. |
 | **Trio Labs** | Development lead | A client pharmacy portal: clinic portal and pharmacy console on one NestJS API, with React 19 frontends. |
 | **[Delta Retail ERP](https://deltaretail.com.eg/)** | Team lead | An integrated retail ERP solution: Dynamics 365 integrations with POS, e-commerce, payments and Egypt's ETA e-invoicing. |
 | **[Jiblie](https://jiblie.com/)** | Team lead | A delivery platform: Laravel backend and admin dashboard plus three Flutter apps on Google Play ([customer](https://play.google.com/store/apps/details?id=com.jiblie.app), [delegate](https://play.google.com/store/apps/details?id=com.jiblie.delegate), [store](https://play.google.com/store/apps/details?id=com.jiblie.store)). |
