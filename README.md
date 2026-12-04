@@ -1,9 +1,8 @@
-<h1>Kariman Nasr Abdelrazek</h1>
+<div align="center">
 
-<p>
-  <b>Squad Lead · Senior Software Engineer</b> · Cairo, Egypt<br>
-  <code>PHP / Laravel</code> <code>Node.js / NestJS</code> <code>React / TypeScript</code> <code>Flutter</code> <code>AWS</code> <code>MCP</code>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,60:1d4ed8,100:6366f1&height=170&section=header&text=Kariman%20Nasr%20Abdelrazek&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Squad%20Lead%20%C2%B7%20Senior%20Software%20Engineer%20%C2%B7%20Cairo&descSize=16&descAlignY=65&animation=fadeIn" alt="Kariman Nasr Abdelrazek, Squad Lead and Senior Software Engineer" width="100%" />
+
+<code>PHP / Laravel</code> <code>Node.js / NestJS</code> <code>React / TypeScript</code> <code>Flutter</code> <code>AWS</code> <code>MCP</code>
 
 <p>
   <a href="https://kariman11.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
@@ -12,6 +11,8 @@
   <a href="https://kariman11.github.io/assets/Kariman-Nasr-Abdelrazek-CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-1E293B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
 </p>
 
+</div>
+
 > I lead the engineers who build healthcare SaaS, retail ERP integrations and mobile apps, and I build the AI tooling that lets a WordPress team ship 100+ client sites faster.
 
 ### Right now
@@ -19,6 +20,13 @@
 - Leading a squad of frontend, backend and mobile engineers plus interns at **Orthoplex Solutions** (Squad Lead since May 2026; joined in January as a Senior Software Engineer leading two juniors).
 - Development lead on the company's healthcare products and its WordPress delivery across 100+ client websites.
 - Part-time, leading **[Delta Retail Solution](https://deltaretail.com.eg/)**'s remote development team since 2022.
+
+### How I lead a sprint
+
+<table>
+<tr><td align="center" width="33%">🧭<br><b>1 · Plan</b><br><sub>Sprint goals and clear tickets</sub></td><td align="center" width="33%">🧩<br><b>2 · Break down</b><br><sub>Tasks sized for each engineer</sub></td><td align="center" width="33%">🛠️<br><b>3 · Build</b><br><sub>Unblock early, pair when stuck</sub></td></tr>
+<tr><td align="center" width="33%">🔍<br><b>4 · Review</b><br><sub>Every pull request, for quality and security</sub></td><td align="center" width="33%">📝<br><b>5 · Hand off</b><br><sub>Written handoffs and task updates</sub></td><td align="center" width="33%">🚀<br><b>6 · Release</b><br><sub>Staging first, then production</sub></td></tr>
+</table>
 
 ### Selected work
 
@@ -50,18 +58,18 @@
 
 **WordPress & AI tooling**
 
-- **WordPress MCP + AI Kit**: an MCP server inside WordPress plus 40 agent skills. The team now builds sites from Figma by prompting.
-- **Beky Cache Pilot**: a caching and Core Web Vitals plugin I built alone, live on WordPress.org.
-- **Agent Readiness Kit**: makes any site discoverable by AI agents.
+- **AI site-building kit for WordPress**: an MCP server inside WordPress plus 40 agent skills. The team now builds sites from Figma by prompting.
+- **Page caching & Core Web Vitals plugin**: built single-handedly, live on WordPress.org.
+- **AI-agent readiness toolkit**: makes any site discoverable by AI agents.
 
 </td>
 <td width="50%" valign="top">
 
 **Team tools**
 
-- **WordPress.org pre-review simulator** (Python)
+- **Plugin pre-review simulator** (Python)
 - **VPS security scanner** for hosted sites
-- **SEO & Semrush re-test scanner**
+- **SEO re-test scanner**
 - **Claude Code session manager** (FastAPI, React) for per-developer AI limits
 - **Offline registration app** (PWA + Electron) and a **React / Strapi content platform**
 
