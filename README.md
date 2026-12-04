@@ -14,7 +14,7 @@
 ## What I do
 
 - **Lead a squad** of frontend, backend and mobile engineers plus interns at [Orthoplex Solutions](https://github.com/orthoplex-solutions): sprint planning, code review, handoffs and releases.
-- **Development lead** on Orthoplex's healthcare projects: TapType (multi-tenant SaaS for pharmacies and clinics in Canada and the US), RemedyGo, Demiana Health and Trio Labs.
+- **Development lead** on healthcare products: a multi-tenant SaaS for pharmacies and clinics in Canada and the US, a virtual pharmacist service, a telemedicine platform and a clinic & pharmacy portal.
 - **Lead WordPress delivery** across 100+ client websites, from custom plugins to launch.
 - **Part-time team lead** at [Delta Retail Solution](https://deltaretail.com.eg/): retail ERP integrations with Dynamics 365, and the [BY ME](https://byme.sa/) and [Jiblie](https://jiblie.com/) apps.
 
@@ -24,22 +24,22 @@ Products of Orthoplex Solutions, Delta Retail Solution, EEC Group and their clie
 
 | Project | My role | What it is |
 |---|---|---|
-| **TapType** | Development lead, backend | Orthoplex's multi-tenant healthcare SaaS for pharmacies and clinics in Canada and the US: patient intake, subscriptions, e-signed PDFs, fax, AWS ECS, compliance. |
-| **RemedyGo** | Development lead | Virtual pharmacist consultations: live matching to an available pharmacist, in-browser audio calls (WebRTC / Telnyx) and prescriptions by fax. |
-| **Demiana Health** | Development lead | A client telemedicine platform with a patient-intake assessment flow and a React / TypeScript website. |
-| **Trio Labs** | Development lead | A client pharmacy portal: clinic portal and pharmacy console on one NestJS API, with React 19 frontends. |
+| **Multi-Tenant Healthcare SaaS** | Development lead, backend | A multi-tenant healthcare SaaS for pharmacies and clinics in Canada and the US: patient intake, subscriptions, e-signed PDFs, fax, AWS ECS, compliance. |
+| **Virtual Pharmacist Consultations** | Development lead | Virtual pharmacist consultations: live matching to an available pharmacist, in-browser audio calls (WebRTC / Telnyx) and prescriptions by fax. |
+| **Telemedicine Platform** | Development lead | A client telemedicine platform with a patient-intake assessment flow and a React / TypeScript website. |
+| **Clinic & Pharmacy Portal** | Development lead | A client pharmacy portal: clinic portal and pharmacy console on one NestJS API, with React 19 frontends. |
 | **[Delta Retail ERP](https://deltaretail.com.eg/)** | Team lead | An integrated retail ERP solution: Dynamics 365 integrations with POS, e-commerce, payments and Egypt's ETA e-invoicing. |
 | **[Jiblie](https://jiblie.com/)** | Team lead | A delivery platform: Laravel backend and admin dashboard plus three Flutter apps on Google Play ([customer](https://play.google.com/store/apps/details?id=com.jiblie.app), [delegate](https://play.google.com/store/apps/details?id=com.jiblie.delegate), [store](https://play.google.com/store/apps/details?id=com.jiblie.store)). |
 | **[BY ME](https://byme.sa/)** | Backend and dashboard | Laravel backend and admin dashboard for a Saudi e-commerce platform's customer and vendor apps. |
-| **CopticRites** | Lead developer | React frontend and Strapi backend. |
-| **TFO Canada Offline Registration** | Built | An offline PWA and Electron desktop app in English, French and Spanish that generates import-ready SQL. |
+| **Content Platform** | Lead developer | React frontend and Strapi backend. |
+| **Offline Registration App** | Built | A Canadian client's offline PWA and Electron desktop app in English, French and Spanish that generates import-ready SQL. |
 | **EEC Group ERP** | Senior backend engineer | HR for 1,000+ employees, performance evaluation, ETA e-invoicing, and ticketing and project management modules. |
 
 ## Tools I built for the team
 
 | Tool | What it is |
 |---|---|
-| **Orthoplex WordPress MCP + AI Kit** | An MCP server inside WordPress plus 40 agent skills for Claude Code, Cursor, opencode and Antigravity. The team now builds and rebuilds sites from Figma by prompting. |
+| **WordPress MCP + AI Kit** | An MCP server inside WordPress plus 40 agent skills for Claude Code, Cursor, opencode and Antigravity. The team now builds and rebuilds sites from Figma by prompting. |
 | **Beky Cache Pilot** | A company plugin I developed single-handedly, live on WordPress.org: builder-safe page caching and Core Web Vitals fixes. |
 | **Agent Readiness Kit** | A WordPress snippet plus PHP and Node.js packages that make a site discoverable by AI agents ([isitagentready.com](https://isitagentready.com/)). |
 | **WordPress.org Pre-Review Simulator** | Runs reviewer-style checks on a plugin before it's submitted. |
