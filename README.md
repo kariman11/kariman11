@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,60:1d4ed8,100:6366f1&height=170&section=header&text=Kariman%20Nasr%20Abdelrazek&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Squad%20Lead%20%C2%B7%20Senior%20Software%20Engineer%20%C2%B7%20Cairo&descSize=16&descAlignY=65&animation=fadeIn" alt="Kariman Nasr Abdelrazek, Squad Lead and Senior Software Engineer" width="100%" />
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=60A5FA&center=true&vCenter=true&width=680&lines=Leading+a+squad+of+frontend%2C+backend+%26+mobile+engineers;Healthcare+SaaS+for+pharmacies+%26+clinics;Retail+ERP+integrations+with+Dynamics+365;Flutter+apps+live+on+Google+Play;MCP+servers+%26+AI+tooling+for+100%2B+WordPress+sites" alt="Leading a squad; healthcare SaaS; retail ERP; Flutter apps; MCP and AI tooling" />
+
 <code>PHP / Laravel</code> <code>Node.js / NestJS</code> <code>React / TypeScript</code> <code>Flutter</code> <code>AWS</code> <code>MCP</code>
 
 <p>
